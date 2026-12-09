@@ -1,0 +1,3 @@
+Naim Puzzle Kingdom v20.0
+Android package: com.sqnayem.puzzlerajjo
+Build: GitHub Actions
