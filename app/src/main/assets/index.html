@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#070816"><title>নাঈমের ধাঁধা রাজ্য v20.0</title>
+<style>
+:root{--cyan:#46ffe0;--purple:#a78bfa;--pink:#ff5ebc;--bg:#070816;--panel:#11152b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#26316b 0%,#10132d 36%,#070816 76%);color:#f8faff;font-family:system-ui,"Noto Sans Bengali",sans-serif;display:flex;justify-content:center;align-items:center;padding:15px;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#ffffff70 1px,transparent 1px);background-size:39px 39px;opacity:.13}
+.app{width:100%;max-width:490px;position:relative;z-index:1}.glass{background:linear-gradient(145deg,#171c3beF,#0c1025f5);border:1px solid #5bffe04a;border-radius:27px;padding:20px;box-shadow:0 22px 65px #0009,0 0 30px #38f5d51a,inset 0 1px #ffffff18;animation:rise .55s ease}
+@keyframes rise{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+header{text-align:center;margin-bottom:17px}.logo{width:68px;height:68px;margin:0 auto 10px;border-radius:22px;display:grid;place-items:center;font-size:34px;background:linear-gradient(145deg,#283e77,#6c3fa1);box-shadow:0 8px 26px #6b50ff55,inset 0 1px #ffffff55;border:1px solid #a7a0ff66}
+h1{font-size:22px;line-height:1.35;margin:0;color:var(--cyan);text-shadow:0 0 18px #40ffe077} .tag{font-size:11px;color:#ff8acb;letter-spacing:1px;margin-top:5px;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:15px 0}.stat{background:#ffffff0b;border:1px solid #ffffff16;border-radius:13px;padding:9px 4px;text-align:center}.stat b{display:block;font-size:16px;color:#fff}.stat small{font-size:10px;color:#aab5d4}
+.progress{height:7px;background:#ffffff14;border-radius:20px;overflow:hidden;margin:10px 0 16px}.progress>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--purple),var(--cyan));border-radius:20px;transition:width .3s}
+.pill{display:inline-block;border:1px solid #a78bfa55;color:#d5c8ff;background:#9b7cff16;border-radius:20px;padding:5px 11px;font-size:11px;font-weight:800}
+.question{background:linear-gradient(135deg,#153b4a66,#44306b55);border:1px solid #50fce044;border-left:4px solid var(--cyan);border-radius:17px;padding:20px 16px;min-height:125px;display:flex;align-items:center;font-size:18px;line-height:1.65;margin:12px 0 16px;box-shadow:inset 0 0 22px #0003}
+.answers{display:grid;gap:10px}.answer{width:100%;border:1px solid #ffffff26;border-radius:14px;padding:14px 15px;background:linear-gradient(110deg,#253c68,#453568);color:white;text-align:left;font-size:15px;font-weight:650;box-shadow:0 5px 12px #0004;transition:.18s}.answer:active{transform:scale(.98)}.answer:disabled{opacity:.85}.answer.good{border-color:#35ffd0;background:#075e50}.answer.bad{border-color:#ff5c83;background:#6a1d3b}
+.message{min-height:43px;padding:12px 4px 3px;text-align:center;font-size:14px;font-weight:750}.actions{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin-top:8px}
+.btn{border:0;border-radius:14px;padding:13px 16px;font-size:14px;font-weight:800;color:#08121c;background:linear-gradient(120deg,var(--cyan),#65b9ff);box-shadow:0 6px 18px #37dcca35;flex:1;min-width:110px}.btn.secondary{color:#f7f3ff;background:linear-gradient(120deg,#493b7e,#633f86);border:1px solid #c3aaff55;box-shadow:none}.btn.pink{background:linear-gradient(120deg,#ff78bc,#ffb36c)}.btn:disabled{opacity:.4}
+.screen{display:none}.screen.active{display:block}.center{text-align:center}.hero{font-size:54px;margin:15px}.subtitle{color:#bac5e5;font-size:13px;line-height:1.7}.choices{display:grid;grid-template-columns:1fr;gap:10px;margin:20px 0}.choice{background:#ffffff0b;border:1px solid #ffffff1f;color:white;padding:15px;border-radius:14px;text-align:left;font-size:15px;font-weight:750}.choice span{float:right;color:var(--cyan)}.foot{text-align:center;color:#697694;font-size:10px;margin:14px 0 0}.topline{display:flex;justify-content:space-between;align-items:center;gap:8px}.mini{background:#ffffff12;border:1px solid #ffffff22;color:#dce6ff;padding:8px 10px;border-radius:11px;font-size:12px}
+@media(min-height:780px){.glass{padding:23px}.question{min-height:145px}}
+</style>
+</head>
+<body><main class="app"><section class="glass">
+<header><div class="logo">🧩</div><h1>নাঈমের আল্টিমেট<br>ধাঁধা রাজ্য</h1><div class="tag">ULTRA PUZZLE • VERSION 20.0</div></header>
+<div id="home" class="screen active center"><div class="hero">🌌</div><h2 style="margin:0 0 8px;color:#fff">বুদ্ধির আসল পরীক্ষা!</h2><p class="subtitle">নতুন ধাঁধা, কয়েন, লাইফ, হিন্ট এবং লেভেল—সব এক জায়গায়। নিজের রেকর্ড নিজেই ভাঙো!</p><div class="stats"><div class="stat"><b id="homeBest">০</b><small>সেরা স্কোর</small></div><div class="stat"><b id="homeCoins">০</b><small>কয়েন</small></div><div class="stat"><b id="homePlayed">০</b><small>খেলা হয়েছে</small></div><div class="stat"><b id="homeLevel">১</b><small>লেভেল</small></div></div><div class="choices"><button class="choice" onclick="startGame('সহজ')">🟢 সহজ ধাঁধা <span>শুরু ➜</span></button><button class="choice" onclick="startGame('মাঝারি')">🟡 মাঝারি ধাঁধা <span>শুরু ➜</span></button><button class="choice" onclick="startGame('কঠিন')">🔴 কঠিন ধাঁধা <span>শুরু ➜</span></button><button class="choice" onclick="startGame('সব')">⚡ মিক্সড চ্যালেঞ্জ <span>শুরু ➜</span></button></div><div class="actions"><button class="btn secondary" onclick="showStats()">🏆 আমার রেকর্ড</button><button class="btn secondary" onclick="toggleSound()">🔊 <span id="soundLabel">সাউন্ড চালু</span></button></div></div>
+<div id="game" class="screen"><div class="topline"><button class="mini" onclick="showHome()">⌂ হোম</button><span class="pill" id="difficulty">মিক্সড</span><button class="mini" onclick="toggleSound()">♫ <span id="soundMini">ON</span></button></div>
+<div class="stats"><div class="stat"><b id="level">১</b><small>লেভেল</small></div><div class="stat"><b id="score">০</b><small>স্কোর</small></div><div class="stat"><b id="coins">০</b><small>কয়েন</small></div><div class="stat"><b id="lives">❤️❤️❤️</b><small>লাইফ</small></div></div>
+<div class="topline"><span class="pill" id="round">ধাঁধা ১</span><span class="subtitle" id="streak">🔥 স্ট্রিক ০</span></div><div class="progress"><i id="bar"></i></div>
+<div class="question" id="question">ধাঁধা লোড হচ্ছে...</div><div class="answers" id="answers"></div><div class="message" id="message"></div>
+<div class="actions"><button class="btn secondary" id="hintBtn" onclick="useHint()">💡 হিন্ট (৫ কয়েন)</button><button class="btn" id="nextBtn" onclick="nextQuestion()" disabled>পরের ধাঁধা ➜</button></div></div>
+<div id="over" class="screen center"><div class="hero">🏁</div><h2 id="overTitle">খেলা শেষ!</h2><p class="subtitle" id="overText"></p><div class="stats"><div class="stat"><b id="finalScore">০</b><small>স্কোর</small></div><div class="stat"><b id="finalCoins">০</b><small>কয়েন</small></div><div class="stat"><b id="finalBest">০</b><small>সেরা</small></div><div class="stat"><b id="finalLevel">১</b><small>লেভেল</small></div></div><div class="actions"><button class="btn" onclick="startGame(mode)">আবার খেলি ↻</button><button class="btn secondary" onclick="showHome()">হোমে ফিরি</button></div></div>
+<div id="records" class="screen center"><div class="hero">🏆</div><h2>তোমার অর্জন</h2><div class="stats"><div class="stat"><b id="rBest">০</b><small>সেরা স্কোর</small></div><div class="stat"><b id="rCoins">০</b><small>মোট কয়েন</small></div><div class="stat"><b id="rPlayed">০</b><small>মোট খেলা</small></div><div class="stat"><b id="rLevel">১</b><small>সর্বোচ্চ লেভেল</small></div></div><p class="subtitle">তোমার অগ্রগতি এই ফোনেই সেভ থাকে।</p><button class="btn" onclick="showHome()">ফিরে যাও</button></div>
+<div class="foot">পরিচালনায়: নাঈম ভাই • পাথরঘাটা, বরিশাল</div></section></main>
+<script>
+const riddles=[
+{q:"এমন কোন জিনিসটি তোমার নিজের, কিন্তু তোমার চেয়ে অন্যরা বেশি ব্যবহার করে?",o:["তোমার নাম","মোবাইল","জামা","কলম"],a:0,d:"সহজ",h:"মানুষ তোমাকে ডাকতে এটি ব্যবহার করে।"},
+{q:"কোন জিনিস যতই শুকায়, ততই ভিজে?",o:["রোদ","তোয়ালে","বাতাস","কাগজ"],a:1,d:"সহজ",h:"গোসলের পর এটি কাজে লাগে।"},
+{q:"দাঁত আছে, কিন্তু কামড়াতে পারে না—কী?",o:["কুমির","চিরুনি","বাঘ","কুকুর"],a:1,d:"সহজ",h:"চুল আঁচড়াতে ব্যবহার হয়।"},
+{q:"মাথা আছে, লেজ আছে, কিন্তু শরীর নেই—কী?",o:["সাপ","মুদ্রা","পাখি","মাছ"],a:1,d:"সহজ",h:"টস করার সময় হাতে থাকে।"},
+{q:"যত কাটবে, তত বড় হবে—কী?",o:["গর্ত","কাপড়","দড়ি","গাছ"],a:0,d:"সহজ",h:"মাটি খুঁড়লে এটি তৈরি হয়।"},
+{q:"কোন ঘরে দরজা-জানালা নেই?",o:["স্কুলঘর","মাশরুম","রান্নাঘর","গোডাউন"],a:1,d:"সহজ",h:"এটি এক ধরনের খাবার।"},
+{q:"পা নেই, তবু চলে; মুখ নেই, তবু কথা বলে—কী?",o:["ঘড়ি","রেডিও","নদী","সবগুলো"],a:3,d:"সহজ",h:"প্রতিটি বিকল্পের সঙ্গে ধাঁধার মিল আছে।"},
+{q:"কোন জিনিস ভাঙলে তবেই ব্যবহার করা যায়?",o:["চেয়ার","ডিম","গ্লাস","বই"],a:1,d:"সহজ",h:"নাশতায় প্রায়ই খাওয়া হয়।"},
+{q:"দিনে একবার, রাতে দুবার আসে; বছরে একবারও আসে না—কী?",o:["চাঁদ","'র' অক্ষর","সূর্য","বৃষ্টি"],a:1,d:"মাঝারি",h:"শব্দের বানান খেয়াল করো।"},
+{q:"যার শহর আছে কিন্তু বাড়ি নেই, নদী আছে কিন্তু পানি নেই—কী?",o:["মানচিত্র","স্বপ্ন","বই","টেলিভিশন"],a:0,d:"মাঝারি",h:"কাগজে পৃথিবীর জায়গা দেখায়।"},
+{q:"কোন জিনিসটি এক জায়গায় দাঁড়িয়ে থেকেও সারা পৃথিবী ঘুরে?",o:["ডাকটিকিট","গাছ","পাহাড়","ঘড়ি"],a:0,d:"মাঝারি",h:"চিঠির খামের কোণে থাকে।"},
+{q:"যত বেশি নেবে, তত বেশি পেছনে ফেলে যাবে—কী?",o:["টাকা","পদক্ষেপ","খাবার","সময়"],a:1,d:"মাঝারি",h:"হাঁটার সঙ্গে সম্পর্কিত।"},
+{q:"কোন জিনিসের হাত আছে কিন্তু তালি দিতে পারে না?",o:["মানুষ","ঘড়ি","বানর","পুতুল"],a:1,d:"সহজ",h:"সময় দেখায়।"},
+{q:"কোন জিনিসের চোখ আছে, কিন্তু দেখতে পায় না?",o:["সুই","বিড়াল","পেঁচা","ঈগল"],a:0,d:"সহজ",h:"সুতা এর মধ্যে ঢোকানো হয়।"},
+{q:"কোন জিনিসটি মুখে না দিয়েও খাওয়া যায়?",o:["ধমক","ধাঁধা","বাতাস","সবগুলো"],a:3,d:"মাঝারি",h:"এগুলো কথার ছলে বলা হয়।"},
+{q:"কোন জিনিসটি সবসময় সামনে যায়, কখনো ফিরে আসে না?",o:["সময়","গাড়ি","মানুষ","নৌকা"],a:0,d:"সহজ",h:"ঘড়িতে মাপা হয়।"},
+{q:"আলোতে জন্মায়, অন্ধকারে হারায়—কী?",o:["ছায়া","তারকা","চাঁদ","আগুন"],a:0,d:"সহজ",h:"তোমার সঙ্গে সঙ্গে চলে।"},
+{q:"কোন ফলের নামের শেষে 'ল' আছে এবং এটি জাতীয় ফল?",o:["আম","কাঁঠাল","লিচু","পেয়ারা"],a:1,d:"সহজ",h:"বাংলাদেশের জাতীয় ফল।"},
+{q:"কোন জিনিসের গলা আছে কিন্তু মাথা নেই?",o:["বোতল","মানুষ","পাখি","ঘোড়া"],a:0,d:"সহজ",h:"পানি রাখার পাত্র।"},
+{q:"কোন জিনিসটি নিজে চলে না, কিন্তু সবাইকে চলতে সাহায্য করে?",o:["জুতা","রাস্তা","ঘড়ি","বাতাস"],a:1,d:"সহজ",h:"গাড়ি ও মানুষ এর ওপর দিয়ে যায়।"},
+{q:"তিনটি আপেল থেকে তুমি দুটি নিলে, তোমার কাছে কয়টি থাকবে?",o:["১","২","৩","৫"],a:1,d:"মাঝারি",h:"তুমি যতগুলো নিয়েছ, তোমার কাছে ততগুলোই।"},
+{q:"একটি মোরগ ছাদের চূড়ায় ডিম পাড়লে ডিম কোন দিকে গড়াবে?",o:["ডানে","বামে","কোনোটাই নয়","সামনে"],a:2,d:"মাঝারি",h:"মোরগ কি ডিম পাড়ে?"},
+{q:"কোন মাসে ২৮ দিন আছে?",o:["ফেব্রুয়ারি","জানুয়ারি","সব মাসে","শুধু অধিবর্ষে"],a:2,d:"মাঝারি",h:"প্রশ্নে ২৮ দিন পূর্ণ হওয়ার কথা বলা হয়েছে।"},
+{q:"এক কেজি তুলা আর এক কেজি লোহার মধ্যে কোনটি ভারী?",o:["তুলা","লোহা","সমান","বলা যায় না"],a:2,d:"মাঝারি",h:"দুটির ওজনই এক কেজি।"},
+{q:"একটি ঘড়ি ৬ বার ঘণ্টা বাজাতে ৫ সেকেন্ড নেয়। ১২ বার বাজাতে কত সেকেন্ড লাগবে?",o:["১০","১১","১২","৫"],a:1,d:"কঠিন",h:"৬ বার বাজলে মাঝখানে ৫টি বিরতি। ১২ বারে ১১টি বিরতি।"},
+{q:"দুই বাবা ও দুই ছেলে মাছ ধরতে গিয়ে ৩টি মাছ পেল, প্রত্যেকে একটি করে পেল। কীভাবে?",o:["একজন মাছ নেয়নি","তারা তিনজন—দাদা, বাবা, ছেলে","মাছ ভাগ করেছে","অসম্ভব"],a:1,d:"কঠিন",h:"এখানে মোট মানুষ চারজন নয়, তিনজন।"},
+{q:"একটি ঘরে ৪ কোণে ৪টি বিড়াল। প্রতিটি বিড়ালের সামনে ৩টি বিড়াল। মোট কয়টি বিড়াল?",o:["৪","৮","১২","১৬"],a:0,d:"কঠিন",h:"প্রতিটি বিড়াল অন্য তিনটিকে দেখতে পায়।"},
+{q:"তুমি দৌড়ে দ্বিতীয় স্থানে থাকা ব্যক্তিকে ছাড়িয়ে গেলে এখন কত নম্বরে?",o:["প্রথম","দ্বিতীয়","তৃতীয়","চতুর্থ"],a:1,d:"মাঝারি",h:"তুমি যার জায়গা নিয়েছ, তার স্থানই পাবে।"},
+{q:"একটি বৈদ্যুতিক ট্রেন উত্তর দিকে যাচ্ছে। বাতাস দক্ষিণে বইছে। ধোঁয়া কোন দিকে যাবে?",o:["উত্তর","দক্ষিণ","পূর্ব","ধোঁয়া নেই"],a:3,d:"মাঝারি",h:"বৈদ্যুতিক ট্রেনে ধোঁয়া হয় না।"},
+{q:"কোন জিনিসটি ভাগ করলে বাড়ে?",o:["দুঃখ","জ্ঞান","রুটি","পানি"],a:1,d:"সহজ",h:"শেখা ও শেখানোর বিষয়।"},
+{q:"একটি সংখ্যাকে তার নিজের সঙ্গে যোগ করে ১০ হয়। সংখ্যাটি কত?",o:["৪","৫","৬","১০"],a:1,d:"সহজ",h:"সংখ্যাটিকে ২ দিয়ে গুণ করলে ১০।"},
+{q:"কোন জিনিসটি কিনলে কালো, জ্বালালে লাল, শেষে ছাই?",o:["কয়লা","লোহা","পাথর","কাঁচ"],a:0,d:"সহজ",h:"জ্বালানি হিসেবে ব্যবহৃত হয়।"},
+{q:"কোন প্রাণী চোখ খোলা রেখেও ঘুমাতে পারে?",o:["মাছ","বিড়াল","কুকুর","ঘোড়া"],a:0,d:"মাঝারি",h:"অনেক মাছের চোখের পাতা নেই।"},
+{q:"একটি শব্দে পাঁচটি অক্ষর। প্রথম অক্ষর বাদ দিলে উড়ে যায়—কী?",o:["পাখি","ঘুড়ি","বিমান","মেঘ"],a:1,d:"কঠিন",h:"শব্দের শুরুতে 'ঘু' বাদ দিলে 'ড়ি'—এটি শব্দখেলা; এই প্রশ্নটি এড়িয়ে যেতে পারো।"},
+{q:"কোন জিনিসটি তোমার কাছে থাকলে তুমি কাউকে দিতে পারো না, আর দিলে আর গোপন থাকে না?",o:["গোপন কথা","টাকা","বই","কলম"],a:0,d:"মাঝারি",h:"সিক্রেট বললে আর সিক্রেট থাকে না।"},
+{q:"কোন জিনিসের পাতা আছে, কিন্তু গাছ নয়?",o:["বই","কলা","ফুল","ঘাস"],a:0,d:"সহজ",h:"পড়াশোনার কাজে লাগে।"},
+{q:"কোন জিনিসটি যত বাড়ে, দেখা তত কমে?",o:["আলো","অন্ধকার","শব্দ","বাতাস"],a:1,d:"সহজ",h:"রাতের সঙ্গে সম্পর্কিত।"},
+{q:"একটি কলম ও একটি খাতার দাম ১১০ টাকা। কলম খাতার চেয়ে ১০০ টাকা বেশি। খাতার দাম কত?",o:["১০","৫","১৫","২০"],a:1,d:"কঠিন",h:"খাতা ৫ হলে কলম ১০৫; মোট ১১০।"},
+{q:"একটি বাসে ১০ জন ছিল। ৩ জন নামল, ৫ জন উঠল। চালকসহ বাসে কয়জন?",o:["১২","১৩","১৫","১০"],a:0,d:"মাঝারি",h:"১০-৩+৫, তারপর চালকসহ হিসাব করো।"},
+{q:"কোন জিনিসটি পানি পান করে কিন্তু কখনো তৃষ্ণা মেটে না?",o:["গাছ","আগুন","মাটি","মাছ"],a:1,d:"মাঝারি",h:"পানি দিলে এটি নিভে যায়, কিন্তু ধাঁধার ইঙ্গিত হলো জ্বালানি।"},
+{q:"একটি ঘড়ি দিনে কয়বার ১২টা বাজায়?",o:["১","২","১২","২৪"],a:1,d:"সহজ",h:"দুপুর ও মধ্যরাত।"},
+{q:"কোন জিনিসের পা নেই, তবু দৌড়ায়?",o:["নদী","ঘোড়া","মানুষ","বিড়াল"],a:0,d:"সহজ",h:"পানির স্রোত বয়ে চলে।"},
+{q:"যে জিনিসটি ভাঙে, কিন্তু কোনো শব্দ হয় না—কী?",o:["প্রতিশ্রুতি","কাঁচ","পাথর","কাঠ"],a:0,d:"মাঝারি",h:"কথা দিয়ে পরে না রাখলে এটি হয়।"},
+{q:"কোন জিনিসের চাবি আছে কিন্তু তালা খোলে না?",o:["পিয়ানো","দরজা","আলমারি","সিন্দুক"],a:0,d:"মাঝারি",h:"বাদ্যযন্ত্র।"},
+{q:"কোন জিনিসটি একবার বললে ভেঙে যায়?",o:["নীরবতা","কাঁচ","বরফ","কাঠ"],a:0,d:"মাঝারি",h:"কেউ কথা বললে এটি আর থাকে না।"}
+];
+let mode="সব",deck=[],current=null,score=0,coins=0,lives=3,level=1,streak=0,answered=false,hintUsed=false,sound=true,round=0;
+let saved={best:0,coins:0,played:0,level:1};
+try{saved={...saved,...JSON.parse(localStorage.getItem("naimPuzzleSave")||"{}")}}catch(e){}
+const bn=n=>Number(n).toLocaleString("bn-BD");
+function persist(){try{localStorage.setItem("naimPuzzleSave",JSON.stringify(saved))}catch(e){}}
+function show(id){document.querySelectorAll(".screen").forEach(x=>x.classList.remove("active"));document.getElementById(id).classList.add("active")}
+function showHome(){updateHome();show("home")}
+function updateHome(){homeBest.textContent=bn(saved.best);homeCoins.textContent=bn(saved.coins);homePlayed.textContent=bn(saved.played);homeLevel.textContent=bn(saved.level)}
+function showStats(){rBest.textContent=bn(saved.best);rCoins.textContent=bn(saved.coins);rPlayed.textContent=bn(saved.played);rLevel.textContent=bn(saved.level);show("records")}
+function startGame(d){mode=d;deck=riddles.filter(x=>d==="সব"||x.d===d).sort(()=>Math.random()-.5);score=0;coins=0;lives=3;level=1;streak=0;round=0;show("game");difficulty.textContent=d==="সব"?"মিক্সড":d;nextQuestion()}
+function shuffleDeck(){deck=riddles.filter(x=>mode==="সব"||x.d===mode).sort(()=>Math.random()-.5)}
+function play(type){if(!sound)return;try{let c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain(),t=c.currentTime;o.connect(g);g.connect(c.destination);o.type=type==="wrong"?"sawtooth":"sine";o.frequency.setValueAtTime(type==="correct"?520:type==="wrong"?170:760,t);o.frequency.exponentialRampToValueAtTime(type==="correct"?980:type==="wrong"?75:340,t+.22);g.gain.setValueAtTime(.14,t);g.gain.exponentialRampToValueAtTime(.001,t+.24);o.start(t);o.stop(t+.25);o.onended=()=>c.close()}catch(e){}}
+function toggleSound(){sound=!sound;soundLabel.textContent=sound?"সাউন্ড চালু":"সাউন্ড বন্ধ";soundMini.textContent=sound?"ON":"OFF";play("click")}
+function nextQuestion(){if(deck.length===0)shuffleDeck();current=deck.pop();answered=false;hintUsed=false;round++;level=Math.floor((round-1)/5)+1;question.textContent=current.q;answers.innerHTML="";message.textContent="";nextBtn.disabled=true;hintBtn.disabled=false;hintBtn.textContent="💡 হিন্ট (৫ কয়েন)";current.o.forEach((v,i)=>{let b=document.createElement("button");b.className="answer";b.textContent=String.fromCharCode(65+i)+"  "+v;b.onclick=()=>answer(i);answers.appendChild(b)});updateStats()}
+function updateStats(){document.getElementById("level").textContent=bn(level);document.getElementById("score").textContent=bn(score);document.getElementById("coins").textContent=bn(coins);document.getElementById("lives").textContent="❤️".repeat(lives)+"🖤".repeat(3-lives);round&& (document.getElementById("round").textContent="ধাঁধা "+bn(round));streak&&0;document.getElementById("streak").textContent="🔥 স্ট্রিক "+bn(streak);document.getElementById("bar").style.width=((round%5||5)*20)+"%"}
+function answer(i){if(answered)return;answered=true;let bs=[...answers.children];bs.forEach(b=>b.disabled=true);if(i===current.a){score+=10;coins+=3;streak++;if(streak%3===0){score+=10;coins+=5;message.textContent="🎉 দারুণ! সঠিক উত্তর। স্ট্রিক বোনাস +১০ স্কোর, +৫ কয়েন!";}else message.textContent="✨ একদম সঠিক! +১০ স্কোর, +৩ কয়েন";bs[i].classList.add("good");play("correct")}else{lives--;streak=0;bs[i].classList.add("bad");bs[current.a].classList.add("good");message.textContent="❌ ভুল হয়েছে! সঠিক উত্তর: "+current.o[current.a];play("wrong")}updateStats();nextBtn.disabled=false;hintBtn.disabled=true;if(lives<=0){nextBtn.textContent="ফলাফল দেখুন";nextBtn.onclick=gameOver}else{nextBtn.textContent="পরের ধাঁধা ➜";nextBtn.onclick=nextQuestion}}
+function useHint(){if(answered||hintUsed)return;if(coins<5){message.textContent="হিন্ট নিতে ৫টি কয়েন দরকার। সঠিক উত্তর দিয়ে কয়েন জমাও!";return}coins-=5;hintUsed=true;message.textContent="💡 হিন্ট: "+current.h;hintBtn.disabled=true;updateStats()}
+function gameOver(){saved.best=Math.max(saved.best,score);saved.coins+=coins;saved.played++;saved.level=Math.max(saved.level,level);persist();finalScore.textContent=bn(score);finalCoins.textContent=bn(coins);finalBest.textContent=bn(saved.best);finalLevel.textContent=bn(level);overTitle.textContent=lives===0?"লাইফ শেষ!":"চমৎকার খেলেছ!";overText.textContent="তোমার এই রাউন্ডের স্কোর "+bn(score)+"। আবার চেষ্টা করো, নতুন রেকর্ড অপেক্ষা করছে!";show("over")}
+updateHome();soundLabel.textContent="সাউন্ড চালু";soundMini.textContent="ON";
+</script></body></html>
